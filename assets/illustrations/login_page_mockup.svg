@@ -1,0 +1,148 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" rx="0" fill="#050914"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#bgGradient)"/>
+  
+  <rect x="0" y="0" width="560" height="1000" fill="#071322"/>
+  <rect x="0" y="0" width="560" height="1000" fill="url(#heroImage)"/>
+  <rect x="0" y="0" width="560" height="1000" fill="url(#heroOverlay)"/>
+  
+  <g opacity="0.95">
+    <rect x="90" y="140" width="58" height="58" rx="16" fill="#111C31" stroke="rgba(255,255,255,0.18)"/>
+    <rect x="103" y="155" width="32" height="28" rx="10" fill="#6EB8FF"/>
+    <rect x="112" y="163" width="14" height="12" rx="5" fill="#0E1728"/>
+  </g>
+  
+  <text x="168" y="176" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="36" font-weight="700">DART Intelligence</text>
+  <text x="168" y="212" fill="#D6E6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Passenger Analysis and Operational Insights</text>
+  <text x="168" y="246" fill="#8FB8E5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="500">Turning passenger data into smarter transport decisions.</text>
+  
+  <g transform="translate(112, 310)">
+    <rect x="0" y="0" width="150" height="86" rx="16" fill="rgba(255,255,255,0.11)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="18" y="40" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">186,880</text>
+    <text x="18" y="64" fill="#BFD8F6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.2">DAILY PASSENGERS</text>
+  </g>
+  
+  <g transform="translate(280, 310)">
+    <rect x="0" y="0" width="150" height="86" rx="16" fill="rgba(255,255,255,0.11)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="18" y="40" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">82%</text>
+    <text x="18" y="64" fill="#BFD8F6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.2">SMART CARD ADOPTION</text>
+  </g>
+  
+  <g transform="translate(112, 420)">
+    <rect x="0" y="0" width="150" height="86" rx="16" fill="rgba(255,255,255,0.11)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="18" y="40" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">5</text>
+    <text x="18" y="64" fill="#BFD8F6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.2">OPERATIONAL CORRIDORS</text>
+  </g>
+  
+  <g transform="translate(280, 420)">
+    <rect x="0" y="0" width="150" height="86" rx="16" fill="rgba(255,255,255,0.11)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="18" y="40" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">TZS 186.9M</text>
+    <text x="18" y="64" fill="#BFD8F6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.2">MONTHLY REVENUE</text>
+  </g>
+  
+  <text x="90" y="900" fill="#9AB4CF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="500">© 2026 DART Intelligence</text>
+  
+  <g transform="translate(890, 225)">
+    <rect x="0" y="0" width="470" height="550" rx="32" fill="rgba(10, 17, 34, 0.82)" stroke="rgba(255,255,255,0.16)"/>
+    <rect x="0" y="0" width="470" height="550" rx="32" fill="url(#glassTint)"/>
+    <rect x="0" y="0" width="470" height="550" rx="32" fill="url(#glassGlow)"/>
+    <rect x="0" y="0" width="470" height="550" rx="32" filter="url(#shadow)"/>
+  </g>
+  
+  <text x="928" y="292" fill="#5EA8FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="3.2">SECURE ACCESS</text>
+  <text x="928" y="330" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="700">Welcome Back</text>
+  <text x="928" y="360" fill="#AAB9CD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="500">Sign in to access DART Intelligence</text>
+  
+  <g transform="translate(928, 392)">
+    <rect x="0" y="0" width="380" height="54" rx="14" fill="#0F1727" stroke="#2A3B58"/>
+    <text x="18" y="34" fill="#E3ECF7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Corporate Email</text>
+  </g>
+  
+  <g transform="translate(928, 470)">
+    <rect x="0" y="0" width="380" height="54" rx="14" fill="#0F1727" stroke="#2A3B58"/>
+    <text x="18" y="34" fill="#E3ECF7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Password</text>
+  </g>
+  
+  <g transform="translate(928, 546)">
+    <rect x="0" y="0" width="16" height="16" rx="4" fill="#10213C" stroke="#4A95FF"/>
+    <text x="28" y="13" fill="#DCE7F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Remember Me</text>
+    <text x="260" y="13" fill="#81BFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">Forgot Password?</text>
+  </g>
+  
+  <g transform="translate(928, 600)">
+    <rect x="0" y="0" width="380" height="54" rx="16" fill="url(#buttonGradient)"/>
+    <rect x="0" y="0" width="380" height="54" rx="16" fill="url(#buttonGlow)"/>
+    <text x="150" y="35" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Sign In</text>
+  </g>
+  
+  <g transform="translate(928, 676)">
+    <rect x="0" y="0" width="200" height="44" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+    <text x="18" y="28" fill="#8ABFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Hover state preview</text>
+  </g>
+  
+  <g transform="translate(1130, 676)">
+    <rect x="0" y="0" width="178" height="44" rx="12" fill="#1F7EFF"/>
+    <text x="48" y="28" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">Brightened button</text>
+  </g>
+  
+  <g opacity="0.8">
+    <rect x="560" y="0" width="1" height="1000" fill="rgba(255,255,255,0.06)"/>
+  </g>
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050914"/>
+      <stop offset="1" stop-color="#0C1730"/>
+    </linearGradient>
+    <linearGradient id="heroImage" x1="0" y1="0" x2="560" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B314A"/>
+      <stop offset="0.5" stop-color="#16394D"/>
+      <stop offset="1" stop-color="#0D243A"/>
+    </linearGradient>
+    <linearGradient id="heroOverlay" x1="0" y1="0" x2="560" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#040913" stop-opacity="0.18"/>
+      <stop offset="0.38" stop-color="#071724" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#030911" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="buttonGradient" x1="0" y1="0" x2="380" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B6FFB"/>
+      <stop offset="1" stop-color="#24A8FF"/>
+    </linearGradient>
+    <linearGradient id="buttonGlow" x1="0" y1="0" x2="380" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glassTint" x1="0" y1="0" x2="470" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172441" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#0C1529" stop-opacity="0.84"/>
+    </linearGradient>
+    <radialGradient id="glassGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 180) rotate(65) scale(320 280)">
+      <stop stop-color="#4CADFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#4CADFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="0" y="0" width="470" height="550" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.01 0 0 0 0 0.03 0 0 0 0 0.08 0 0 0 0.4 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_2"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_2" result="shape"/>
+    </filter>
+  </defs>
+  
+  <g opacity="0.9">
+    <rect x="94" y="660" width="110" height="42" rx="8" fill="#0D2234" stroke="#2E5674"/>
+    <rect x="212" y="644" width="118" height="58" rx="10" fill="#0D2234" stroke="#2E5674"/>
+    <rect x="338" y="622" width="134" height="94" rx="12" fill="#0D2234" stroke="#2E5674"/>
+    <path d="M120 710H450" stroke="#4E7B95" stroke-width="3" stroke-linecap="round"/>
+    <path d="M130 734H438" stroke="#34647B" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M104 760H454" stroke="#304F62" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="110" y="606" width="82" height="34" rx="10" fill="#173547"/>
+    <rect x="228" y="588" width="78" height="34" rx="10" fill="#173547"/>
+    <rect x="355" y="572" width="96" height="32" rx="10" fill="#173547"/>
+    <rect x="132" y="640" width="60" height="20" rx="8" fill="#5AA4E1" fill-opacity="0.72"/>
+    <rect x="248" y="626" width="70" height="20" rx="8" fill="#5AA4E1" fill-opacity="0.72"/>
+    <rect x="380" y="612" width="64" height="18" rx="8" fill="#5AA4E1" fill-opacity="0.72"/>
+  </g>
+</svg>
