@@ -1,0 +1,26 @@
+# DART Intelligence Academic Use License (AUL)
+
+This software is released under the **DART Intelligence Academic Use License (AUL)**. It outlines the terms of usage, redistribution, and licensing for the platform:
+
+## 1. Academic Intent
+This software was designed, implemented, and compiled by a collaborative group of five students as part of a **Final Year Project** in partial fulfillment of the requirements for the award of the degree of **Bachelor of Science in Data Science** at the **Eastern Africa Statistical Training Centre (EASTC)** in Dar es Salaam, Tanzania.
+
+## 2. Permitted Use
+The source code, application assets, configuration templates, and compiled binaries are intended exclusively for educational, research, academic review, and advisory demonstration purposes. Accessing, modifying, running, and reproducing the code for study or academic referencing is permitted.
+
+## 3. Commercial Restrictions
+Any commercial exploitation, commercial licensing, rebranding, distribution, or sale of this software, its analytics engine weights, or database orchestration services in a production transit environment is strictly prohibited without the prior written consent of the DART Intelligence Project Team.
+
+## 4. Attribution
+Any subsequent academic research, publications, repository forks, or derived software works that incorporate components, algorithms, logic, or assets from this project must display prominent attribution referencing the original project team and the Eastern Africa Statistical Training Centre (EASTC).
+
+## 5. Third-Party Components
+This software utilizes third-party open-source libraries and modules, including but not limited to **Streamlit**, **Pandas**, **Plotly**, **NumPy**, **Scikit-Learn**, **OpenPyXL**, and **Joblib**. These libraries and components remain subject to their own respective open-source licenses (such as Apache 2.0, MIT, BSD, or similar). This Academic Use License does not replace, override, or modify any third-party license terms.
+
+## 6. No Warranty
+The software is provided **"as is"**, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement. In no event shall the authors, the project team, or the institution be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+
+---
+
+Copyright © 2026 DART Intelligence Project Team.  
+All Rights Reserved.
